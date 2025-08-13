@@ -1,0 +1,5 @@
+{
+  "project_info": { "project_number": "YOUR_NUMBER", "project_id": "YOUR_PROJECT_ID" },
+  "client": [{ "client_info": { "mobilesdk_app_id": "1:YOUR_NUMBER:android:HASH", "android_client_info": { "package_name": "com.yourcompany.urgecare" } }, "api_key": [{ "current_key": "YOUR_API_KEY" }]}],
+  "configuration_version": "1"
+}

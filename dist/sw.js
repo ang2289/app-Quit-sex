@@ -1,0 +1,2 @@
+const CACHE='urgecare-v1';const ASSETS=['/','/index.html'];self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)))})
+self.addEventListener('fetch',e=>{const r=e.request;e.respondWith(caches.match(r).then(res=>res||fetch(r).then(net=>{if(r.method==='GET'&&net.ok&&new URL(r.url).origin===location.origin){const copy=net.clone();caches.open(CACHE).then(c=>c.put(r,copy))}return net}).catch(()=>caches.match('/index.html'))))})
